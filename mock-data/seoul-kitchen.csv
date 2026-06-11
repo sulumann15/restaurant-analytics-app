@@ -1,0 +1,209 @@
+date,customers,dishName,dishCount,dishRevenue
+2024-05-01,53,Bibimbap,14,209.86
+2024-05-01,,Bulgogi,14,251.86
+2024-05-01,,Kimchi Fried Rice,15,194.85
+2024-05-01,,Pan-Fried Dumplings,14,139.86
+2024-05-01,,Glass Noodles,12,167.88
+2024-05-01,,Vegetable Spring Rolls,11,98.89
+2024-05-01,,Miso Soup,9,35.91
+2024-05-01,,Green Tea,9,26.91
+2024-05-02,72,Bibimbap,18,269.82
+2024-05-02,,Bulgogi,20,359.80
+2024-05-02,,Kimchi Fried Rice,20,259.80
+2024-05-02,,Pan-Fried Dumplings,17,169.83
+2024-05-02,,Glass Noodles,17,237.83
+2024-05-02,,Vegetable Spring Rolls,15,134.85
+2024-05-02,,Miso Soup,12,47.88
+2024-05-02,,Green Tea,11,32.89
+2024-05-03,63,Bibimbap,20,299.80
+2024-05-03,,Bulgogi,16,287.84
+2024-05-03,,Kimchi Fried Rice,14,181.86
+2024-05-03,,Pan-Fried Dumplings,13,129.87
+2024-05-03,,Glass Noodles,13,181.87
+2024-05-03,,Vegetable Spring Rolls,11,98.89
+2024-05-03,,Miso Soup,10,39.90
+2024-05-03,,Green Tea,8,23.92
+2024-05-04,120,Bibimbap,30,449.70
+2024-05-04,,Bulgogi,32,575.68
+2024-05-04,,Kimchi Fried Rice,33,428.67
+2024-05-04,,Pan-Fried Dumplings,35,349.65
+2024-05-04,,Glass Noodles,23,321.77
+2024-05-04,,Vegetable Spring Rolls,23,206.77
+2024-05-04,,Miso Soup,19,75.81
+2024-05-04,,Green Tea,21,62.79
+2024-05-06,59,Bibimbap,18,269.82
+2024-05-06,,Bulgogi,18,323.82
+2024-05-06,,Kimchi Fried Rice,13,168.87
+2024-05-06,,Pan-Fried Dumplings,13,129.87
+2024-05-06,,Glass Noodles,15,209.85
+2024-05-06,,Vegetable Spring Rolls,11,98.89
+2024-05-06,,Miso Soup,11,43.89
+2024-05-06,,Green Tea,9,26.91
+2024-05-07,70,Bibimbap,21,314.79
+2024-05-07,,Bulgogi,21,377.79
+2024-05-07,,Kimchi Fried Rice,21,272.79
+2024-05-07,,Pan-Fried Dumplings,20,199.80
+2024-05-07,,Glass Noodles,16,223.84
+2024-05-07,,Vegetable Spring Rolls,13,116.87
+2024-05-07,,Miso Soup,11,43.89
+2024-05-07,,Green Tea,13,38.87
+2024-05-08,70,Bibimbap,19,284.81
+2024-05-08,,Bulgogi,17,305.83
+2024-05-08,,Kimchi Fried Rice,17,220.83
+2024-05-08,,Pan-Fried Dumplings,16,159.84
+2024-05-08,,Glass Noodles,17,237.83
+2024-05-08,,Vegetable Spring Rolls,14,125.86
+2024-05-08,,Miso Soup,14,55.86
+2024-05-08,,Green Tea,12,35.88
+2024-05-09,73,Bibimbap,21,314.79
+2024-05-09,,Bulgogi,17,305.83
+2024-05-09,,Kimchi Fried Rice,21,272.79
+2024-05-09,,Pan-Fried Dumplings,16,159.84
+2024-05-09,,Glass Noodles,14,195.86
+2024-05-09,,Vegetable Spring Rolls,14,125.86
+2024-05-09,,Miso Soup,15,59.85
+2024-05-09,,Green Tea,14,41.86
+2024-05-10,73,Bibimbap,22,329.78
+2024-05-10,,Bulgogi,21,377.79
+2024-05-10,,Kimchi Fried Rice,21,272.79
+2024-05-10,,Pan-Fried Dumplings,15,149.85
+2024-05-10,,Glass Noodles,13,181.87
+2024-05-10,,Vegetable Spring Rolls,12,107.88
+2024-05-10,,Miso Soup,14,55.86
+2024-05-10,,Green Tea,13,38.87
+2024-05-11,113,Bibimbap,40,599.60
+2024-05-11,,Bulgogi,31,557.69
+2024-05-11,,Kimchi Fried Rice,33,428.67
+2024-05-11,,Pan-Fried Dumplings,30,299.70
+2024-05-11,,Glass Noodles,27,377.73
+2024-05-11,,Vegetable Spring Rolls,22,197.78
+2024-05-11,,Miso Soup,21,83.79
+2024-05-11,,Green Tea,18,53.82
+2024-05-13,50,Bibimbap,14,209.86
+2024-05-13,,Bulgogi,16,287.84
+2024-05-13,,Kimchi Fried Rice,15,194.85
+2024-05-13,,Pan-Fried Dumplings,13,129.87
+2024-05-13,,Glass Noodles,9,125.91
+2024-05-13,,Vegetable Spring Rolls,10,89.90
+2024-05-13,,Miso Soup,9,35.91
+2024-05-13,,Green Tea,8,23.92
+2024-05-14,48,Bibimbap,13,194.87
+2024-05-14,,Bulgogi,12,215.88
+2024-05-14,,Kimchi Fried Rice,14,181.86
+2024-05-14,,Pan-Fried Dumplings,12,119.88
+2024-05-14,,Glass Noodles,11,153.89
+2024-05-14,,Vegetable Spring Rolls,9,80.91
+2024-05-14,,Miso Soup,9,35.91
+2024-05-14,,Green Tea,7,20.93
+2024-05-15,53,Bibimbap,19,284.81
+2024-05-15,,Bulgogi,17,305.83
+2024-05-15,,Kimchi Fried Rice,16,207.84
+2024-05-15,,Pan-Fried Dumplings,11,109.89
+2024-05-15,,Glass Noodles,11,153.89
+2024-05-15,,Vegetable Spring Rolls,11,98.89
+2024-05-15,,Miso Soup,9,35.91
+2024-05-15,,Green Tea,10,29.90
+2024-05-16,70,Bibimbap,23,344.77
+2024-05-16,,Bulgogi,18,323.82
+2024-05-16,,Kimchi Fried Rice,19,246.81
+2024-05-16,,Pan-Fried Dumplings,18,179.82
+2024-05-16,,Glass Noodles,13,181.87
+2024-05-16,,Vegetable Spring Rolls,14,125.86
+2024-05-16,,Miso Soup,14,55.86
+2024-05-16,,Green Tea,10,29.90
+2024-05-17,66,Bibimbap,22,329.78
+2024-05-17,,Bulgogi,18,323.82
+2024-05-17,,Kimchi Fried Rice,17,220.83
+2024-05-17,,Pan-Fried Dumplings,13,129.87
+2024-05-17,,Glass Noodles,15,209.85
+2024-05-17,,Vegetable Spring Rolls,11,98.89
+2024-05-17,,Miso Soup,12,47.88
+2024-05-17,,Green Tea,10,29.90
+2024-05-18,102,Bibimbap,27,404.73
+2024-05-18,,Bulgogi,28,503.72
+2024-05-18,,Kimchi Fried Rice,31,402.69
+2024-05-18,,Pan-Fried Dumplings,22,219.78
+2024-05-18,,Glass Noodles,25,349.75
+2024-05-18,,Vegetable Spring Rolls,18,161.82
+2024-05-18,,Miso Soup,16,63.84
+2024-05-18,,Green Tea,19,56.81
+2024-05-20,54,Bibimbap,15,224.85
+2024-05-20,,Bulgogi,16,287.84
+2024-05-20,,Kimchi Fried Rice,12,155.88
+2024-05-20,,Pan-Fried Dumplings,13,129.87
+2024-05-20,,Glass Noodles,12,167.88
+2024-05-20,,Vegetable Spring Rolls,12,107.88
+2024-05-20,,Miso Soup,10,39.90
+2024-05-20,,Green Tea,9,26.91
+2024-05-21,75,Bibimbap,21,314.79
+2024-05-21,,Bulgogi,22,395.78
+2024-05-21,,Kimchi Fried Rice,19,246.81
+2024-05-21,,Pan-Fried Dumplings,18,179.82
+2024-05-21,,Glass Noodles,19,265.81
+2024-05-21,,Vegetable Spring Rolls,13,116.87
+2024-05-21,,Miso Soup,11,43.89
+2024-05-21,,Green Tea,12,35.88
+2024-05-22,68,Bibimbap,18,269.82
+2024-05-22,,Bulgogi,16,287.84
+2024-05-22,,Kimchi Fried Rice,15,194.85
+2024-05-22,,Pan-Fried Dumplings,14,139.86
+2024-05-22,,Glass Noodles,14,195.86
+2024-05-22,,Vegetable Spring Rolls,15,134.85
+2024-05-22,,Miso Soup,10,39.90
+2024-05-22,,Green Tea,9,26.91
+2024-05-23,54,Bibimbap,17,254.83
+2024-05-23,,Bulgogi,14,251.86
+2024-05-23,,Kimchi Fried Rice,14,181.86
+2024-05-23,,Pan-Fried Dumplings,14,139.86
+2024-05-23,,Glass Noodles,11,153.89
+2024-05-23,,Vegetable Spring Rolls,11,98.89
+2024-05-23,,Miso Soup,11,43.89
+2024-05-23,,Green Tea,10,29.90
+2024-05-24,56,Bibimbap,16,239.84
+2024-05-24,,Bulgogi,14,251.86
+2024-05-24,,Kimchi Fried Rice,17,220.83
+2024-05-24,,Pan-Fried Dumplings,15,149.85
+2024-05-24,,Glass Noodles,11,153.89
+2024-05-24,,Vegetable Spring Rolls,12,107.88
+2024-05-24,,Miso Soup,10,39.90
+2024-05-24,,Green Tea,9,26.91
+2024-05-25,90,Bibimbap,25,374.75
+2024-05-25,,Bulgogi,25,449.75
+2024-05-25,,Kimchi Fried Rice,21,272.79
+2024-05-25,,Pan-Fried Dumplings,19,189.81
+2024-05-25,,Glass Noodles,21,293.79
+2024-05-25,,Vegetable Spring Rolls,16,143.84
+2024-05-25,,Miso Soup,18,71.82
+2024-05-25,,Green Tea,16,47.84
+2024-05-27,68,Bibimbap,24,359.76
+2024-05-27,,Bulgogi,20,359.80
+2024-05-27,,Kimchi Fried Rice,19,246.81
+2024-05-27,,Pan-Fried Dumplings,15,149.85
+2024-05-27,,Glass Noodles,12,167.88
+2024-05-27,,Vegetable Spring Rolls,15,134.85
+2024-05-27,,Miso Soup,12,47.88
+2024-05-27,,Green Tea,11,32.89
+2024-05-28,74,Bibimbap,25,374.75
+2024-05-28,,Bulgogi,24,431.76
+2024-05-28,,Kimchi Fried Rice,18,233.82
+2024-05-28,,Pan-Fried Dumplings,17,169.83
+2024-05-28,,Glass Noodles,16,223.84
+2024-05-28,,Vegetable Spring Rolls,12,107.88
+2024-05-28,,Miso Soup,12,47.88
+2024-05-28,,Green Tea,12,35.88
+2024-05-29,64,Bibimbap,18,269.82
+2024-05-29,,Bulgogi,19,341.81
+2024-05-29,,Kimchi Fried Rice,18,233.82
+2024-05-29,,Pan-Fried Dumplings,17,169.83
+2024-05-29,,Glass Noodles,16,223.84
+2024-05-29,,Vegetable Spring Rolls,10,89.90
+2024-05-29,,Miso Soup,11,43.89
+2024-05-29,,Green Tea,12,35.88
+2024-05-30,75,Bibimbap,22,329.78
+2024-05-30,,Bulgogi,22,395.78
+2024-05-30,,Kimchi Fried Rice,20,259.80
+2024-05-30,,Pan-Fried Dumplings,17,169.83
+2024-05-30,,Glass Noodles,15,209.85
+2024-05-30,,Vegetable Spring Rolls,14,125.86
+2024-05-30,,Miso Soup,13,51.87
+2024-05-30,,Green Tea,13,38.87

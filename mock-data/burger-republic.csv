@@ -1,0 +1,199 @@
+date,customers,dishName,dishCount,dishRevenue
+2024-06-01,169,Classic Cheeseburger,55,714.45
+2024-06-01,,Bacon Cheeseburger,54,809.46
+2024-06-01,,Loaded Fries,44,307.56
+2024-06-01,,Chicken Tenders,46,551.54
+2024-06-01,,Onion Rings,46,275.54
+2024-06-01,,Chocolate Milkshake,36,215.64
+2024-06-01,,Veggie Burger,36,503.64
+2024-06-01,,Hot Dog,29,260.71
+2024-06-01,,Apple Pie Slice,28,139.72
+2024-06-02,172,Classic Cheeseburger,57,740.43
+2024-06-02,,Bacon Cheeseburger,49,734.51
+2024-06-02,,Loaded Fries,53,370.47
+2024-06-02,,Chicken Tenders,43,515.57
+2024-06-02,,Onion Rings,36,215.64
+2024-06-02,,Chocolate Milkshake,37,221.63
+2024-06-02,,Veggie Burger,29,405.71
+2024-06-02,,Hot Dog,30,269.70
+2024-06-02,,Apple Pie Slice,29,144.71
+2024-06-03,124,Classic Cheeseburger,32,415.68
+2024-06-03,,Bacon Cheeseburger,31,464.69
+2024-06-03,,Loaded Fries,30,209.70
+2024-06-03,,Chicken Tenders,34,407.66
+2024-06-03,,Onion Rings,26,155.74
+2024-06-03,,Chocolate Milkshake,28,167.72
+2024-06-03,,Veggie Burger,25,349.75
+2024-06-03,,Hot Dog,23,206.77
+2024-06-03,,Apple Pie Slice,18,89.82
+2024-06-04,114,Classic Cheeseburger,32,415.68
+2024-06-04,,Bacon Cheeseburger,36,539.64
+2024-06-04,,Loaded Fries,36,251.64
+2024-06-04,,Chicken Tenders,29,347.71
+2024-06-04,,Onion Rings,24,143.76
+2024-06-04,,Chocolate Milkshake,26,155.74
+2024-06-04,,Veggie Burger,25,349.75
+2024-06-04,,Hot Dog,18,161.82
+2024-06-04,,Apple Pie Slice,18,89.82
+2024-06-05,126,Classic Cheeseburger,41,532.59
+2024-06-05,,Bacon Cheeseburger,30,449.70
+2024-06-05,,Loaded Fries,33,230.67
+2024-06-05,,Chicken Tenders,28,335.72
+2024-06-05,,Onion Rings,29,173.71
+2024-06-05,,Chocolate Milkshake,22,131.78
+2024-06-05,,Veggie Burger,20,279.80
+2024-06-05,,Hot Dog,20,179.80
+2024-06-05,,Apple Pie Slice,20,99.80
+2024-06-06,109,Classic Cheeseburger,33,428.67
+2024-06-06,,Bacon Cheeseburger,35,524.65
+2024-06-06,,Loaded Fries,34,237.66
+2024-06-06,,Chicken Tenders,23,275.77
+2024-06-06,,Onion Rings,28,167.72
+2024-06-06,,Chocolate Milkshake,23,137.77
+2024-06-06,,Veggie Burger,23,321.77
+2024-06-06,,Hot Dog,20,179.80
+2024-06-06,,Apple Pie Slice,20,99.80
+2024-06-07,97,Classic Cheeseburger,29,376.71
+2024-06-07,,Bacon Cheeseburger,33,494.67
+2024-06-07,,Loaded Fries,27,188.73
+2024-06-07,,Chicken Tenders,22,263.78
+2024-06-07,,Onion Rings,22,131.78
+2024-06-07,,Chocolate Milkshake,19,113.81
+2024-06-07,,Veggie Burger,20,279.80
+2024-06-07,,Hot Dog,19,170.81
+2024-06-07,,Apple Pie Slice,16,79.84
+2024-06-08,200,Classic Cheeseburger,63,818.37
+2024-06-08,,Bacon Cheeseburger,50,749.50
+2024-06-08,,Loaded Fries,49,342.51
+2024-06-08,,Chicken Tenders,45,539.55
+2024-06-08,,Onion Rings,43,257.57
+2024-06-08,,Chocolate Milkshake,35,209.65
+2024-06-08,,Veggie Burger,35,489.65
+2024-06-08,,Hot Dog,39,350.61
+2024-06-08,,Apple Pie Slice,34,169.66
+2024-06-09,208,Classic Cheeseburger,70,909.30
+2024-06-09,,Bacon Cheeseburger,60,899.40
+2024-06-09,,Loaded Fries,47,328.53
+2024-06-09,,Chicken Tenders,60,719.40
+2024-06-09,,Onion Rings,56,335.44
+2024-06-09,,Chocolate Milkshake,42,251.58
+2024-06-09,,Veggie Burger,42,587.58
+2024-06-09,,Hot Dog,37,332.63
+2024-06-09,,Apple Pie Slice,29,144.71
+2024-06-10,107,Classic Cheeseburger,28,363.72
+2024-06-10,,Bacon Cheeseburger,33,494.67
+2024-06-10,,Loaded Fries,34,237.66
+2024-06-10,,Chicken Tenders,30,359.70
+2024-06-10,,Onion Rings,27,161.73
+2024-06-10,,Chocolate Milkshake,23,137.77
+2024-06-10,,Veggie Burger,22,307.78
+2024-06-10,,Hot Dog,21,188.79
+2024-06-10,,Apple Pie Slice,16,79.84
+2024-06-11,128,Classic Cheeseburger,34,441.66
+2024-06-11,,Bacon Cheeseburger,43,644.57
+2024-06-11,,Loaded Fries,41,286.59
+2024-06-11,,Chicken Tenders,27,323.73
+2024-06-11,,Onion Rings,33,197.67
+2024-06-11,,Chocolate Milkshake,22,131.78
+2024-06-11,,Veggie Burger,23,321.77
+2024-06-11,,Hot Dog,19,170.81
+2024-06-11,,Apple Pie Slice,24,119.76
+2024-06-12,132,Classic Cheeseburger,46,597.54
+2024-06-12,,Bacon Cheeseburger,43,644.57
+2024-06-12,,Loaded Fries,38,265.62
+2024-06-12,,Chicken Tenders,27,323.73
+2024-06-12,,Onion Rings,33,197.67
+2024-06-12,,Chocolate Milkshake,27,161.73
+2024-06-12,,Veggie Burger,22,307.78
+2024-06-12,,Hot Dog,21,188.79
+2024-06-12,,Apple Pie Slice,22,109.78
+2024-06-13,110,Classic Cheeseburger,31,402.69
+2024-06-13,,Bacon Cheeseburger,36,539.64
+2024-06-13,,Loaded Fries,35,244.65
+2024-06-13,,Chicken Tenders,25,299.75
+2024-06-13,,Onion Rings,26,155.74
+2024-06-13,,Chocolate Milkshake,22,131.78
+2024-06-13,,Veggie Burger,24,335.76
+2024-06-13,,Hot Dog,19,170.81
+2024-06-13,,Apple Pie Slice,16,79.84
+2024-06-14,104,Classic Cheeseburger,31,402.69
+2024-06-14,,Bacon Cheeseburger,32,479.68
+2024-06-14,,Loaded Fries,32,223.68
+2024-06-14,,Chicken Tenders,28,335.72
+2024-06-14,,Onion Rings,22,131.78
+2024-06-14,,Chocolate Milkshake,23,137.77
+2024-06-14,,Veggie Burger,23,321.77
+2024-06-14,,Hot Dog,20,179.80
+2024-06-14,,Apple Pie Slice,19,94.81
+2024-06-15,179,Classic Cheeseburger,61,792.39
+2024-06-15,,Bacon Cheeseburger,47,704.53
+2024-06-15,,Loaded Fries,48,335.52
+2024-06-15,,Chicken Tenders,52,623.48
+2024-06-15,,Onion Rings,46,275.54
+2024-06-15,,Chocolate Milkshake,34,203.66
+2024-06-15,,Veggie Burger,32,447.68
+2024-06-15,,Hot Dog,26,233.74
+2024-06-15,,Apple Pie Slice,26,129.74
+2024-06-16,175,Classic Cheeseburger,62,805.38
+2024-06-16,,Bacon Cheeseburger,43,644.57
+2024-06-16,,Loaded Fries,41,286.59
+2024-06-16,,Chicken Tenders,37,443.63
+2024-06-16,,Onion Rings,46,275.54
+2024-06-16,,Chocolate Milkshake,41,245.59
+2024-06-16,,Veggie Burger,35,489.65
+2024-06-16,,Hot Dog,28,251.72
+2024-06-16,,Apple Pie Slice,24,119.76
+2024-06-17,86,Classic Cheeseburger,27,350.73
+2024-06-17,,Bacon Cheeseburger,21,314.79
+2024-06-17,,Loaded Fries,20,139.80
+2024-06-17,,Chicken Tenders,24,287.76
+2024-06-17,,Onion Rings,19,113.81
+2024-06-17,,Chocolate Milkshake,17,101.83
+2024-06-17,,Veggie Burger,18,251.82
+2024-06-17,,Hot Dog,17,152.83
+2024-06-17,,Apple Pie Slice,16,79.84
+2024-06-18,89,Classic Cheeseburger,30,389.70
+2024-06-18,,Bacon Cheeseburger,28,419.72
+2024-06-18,,Loaded Fries,28,195.72
+2024-06-18,,Chicken Tenders,24,287.76
+2024-06-18,,Onion Rings,24,143.76
+2024-06-18,,Chocolate Milkshake,19,113.81
+2024-06-18,,Veggie Burger,16,223.84
+2024-06-18,,Hot Dog,17,152.83
+2024-06-18,,Apple Pie Slice,16,79.84
+2024-06-19,102,Classic Cheeseburger,27,350.73
+2024-06-19,,Bacon Cheeseburger,29,434.71
+2024-06-19,,Loaded Fries,26,181.74
+2024-06-19,,Chicken Tenders,23,275.77
+2024-06-19,,Onion Rings,26,155.74
+2024-06-19,,Chocolate Milkshake,17,101.83
+2024-06-19,,Veggie Burger,21,293.79
+2024-06-19,,Hot Dog,18,161.82
+2024-06-19,,Apple Pie Slice,15,74.85
+2024-06-20,91,Classic Cheeseburger,29,376.71
+2024-06-20,,Bacon Cheeseburger,26,389.74
+2024-06-20,,Loaded Fries,21,146.79
+2024-06-20,,Chicken Tenders,21,251.79
+2024-06-20,,Onion Rings,20,119.80
+2024-06-20,,Chocolate Milkshake,22,131.78
+2024-06-20,,Veggie Burger,17,237.83
+2024-06-20,,Hot Dog,19,170.81
+2024-06-20,,Apple Pie Slice,13,64.87
+2024-06-21,84,Classic Cheeseburger,27,350.73
+2024-06-21,,Bacon Cheeseburger,28,419.72
+2024-06-21,,Loaded Fries,19,132.81
+2024-06-21,,Chicken Tenders,18,215.82
+2024-06-21,,Onion Rings,18,107.82
+2024-06-21,,Chocolate Milkshake,20,119.80
+2024-06-21,,Veggie Burger,15,209.85
+2024-06-21,,Hot Dog,13,116.87
+2024-06-21,,Apple Pie Slice,13,64.87
+2024-06-22,168,Classic Cheeseburger,44,571.56
+2024-06-22,,Bacon Cheeseburger,49,734.51
+2024-06-22,,Loaded Fries,51,356.49
+2024-06-22,,Chicken Tenders,42,503.58
+2024-06-22,,Onion Rings,34,203.66
+2024-06-22,,Chocolate Milkshake,35,209.65
+2024-06-22,,Veggie Burger,32,447.68
+2024-06-22,,Hot Dog,34,305.66
+2024-06-22,,Apple Pie Slice,31,154.69

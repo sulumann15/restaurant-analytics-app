@@ -1,0 +1,211 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-accent: var(--accent);
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-text-primary: var(--text);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+:root,
+[data-theme="light"] {
+  --bg: #f9fafb;
+  --surface: #ffffff;
+  --text: #111827;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --accent: #7c3aed;
+  --accent-hover: #6d28d9;
+  --accent-fg: #ffffff;
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.07), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-card-hover: 0 6px 16px rgba(0, 0, 0, 0.10), 0 2px 4px rgba(0, 0, 0, 0.06);
+  --glow-1: rgba(124, 58, 237, 0.16);
+  --glow-2: rgba(167, 139, 250, 0.14);
+}
+
+[data-theme="sepia"] {
+  --bg: #f4efe3;
+  --surface: #fdf8ee;
+  --text: #2c1f0f;
+  --muted: #7a6651;
+  --border: #d4c3a3;
+  --accent: #b5712b;
+  --accent-hover: #9a5f22;
+  --accent-fg: #ffffff;
+  --shadow-card: 0 1px 3px rgba(60, 40, 10, 0.10), 0 1px 2px rgba(60, 40, 10, 0.06);
+  --shadow-card-hover: 0 6px 16px rgba(60, 40, 10, 0.14), 0 2px 6px rgba(60, 40, 10, 0.08);
+  --glow-1: rgba(139, 90, 43, 0.18);
+  --glow-2: rgba(115, 72, 32, 0.15);
+}
+
+[data-theme="dark"] {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --border: #334155;
+  --accent: #818cf8;
+  --accent-hover: #6366f1;
+  --accent-fg: #0f172a;
+  --shadow-card: 0 1px 4px rgba(0, 0, 0, 0.35), 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-card-hover: 0 6px 20px rgba(0, 0, 0, 0.50), 0 2px 8px rgba(0, 0, 0, 0.35);
+  --glow-1: rgba(129, 140, 248, 0.16);
+  --glow-2: rgba(34, 211, 238, 0.09);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  transition: background-color 0.25s, color 0.25s;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Animations ── */
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.animate-fade-up { animation: fade-up 0.8s ease-out both; }
+.animate-fade-in { animation: fade-in 0.6s ease-out both; }
+
+/* ── Cards ── */
+
+.card {
+  box-shadow: var(--shadow-card);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+.card:hover {
+  box-shadow: var(--shadow-card-hover);
+  transform: translateY(-1px);
+}
+
+/* ── Chart title accent bar ── */
+
+.chart-title::before {
+  content: '';
+  display: inline-block;
+  width: 3px;
+  height: 0.85em;
+  background: var(--accent);
+  border-radius: 2px;
+  margin-right: 8px;
+  vertical-align: middle;
+  position: relative;
+  top: -1px;
+}
+
+/* ── Scroll reveal ── */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 1s ease-out, transform 1s ease-out;
+}
+.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── Hero scroll hint ── */
+
+@keyframes bounce-soft {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(6px); }
+}
+.animate-bounce-soft { animation: bounce-soft 2.4s ease-in-out infinite; }
+
+/* ── Bar hover cursor ── */
+
+@keyframes cursor-rise {
+  from { transform: scaleY(0); opacity: 0; }
+  to   { transform: scaleY(1); opacity: 1; }
+}
+@keyframes cursor-sweep {
+  from { transform: scaleX(0); opacity: 0; }
+  to   { transform: scaleX(1); opacity: 1; }
+}
+.bar-cursor-rise {
+  transform-box: fill-box;
+  transform-origin: bottom;
+  animation: cursor-rise 0.5s ease-out both;
+  transition: x 0.3s ease-out, y 0.3s ease-out, width 0.3s ease-out, height 0.3s ease-out;
+}
+.bar-cursor-sweep {
+  transform-box: fill-box;
+  transform-origin: left;
+  animation: cursor-sweep 0.5s ease-out both;
+  transition: x 0.3s ease-out, y 0.3s ease-out, width 0.3s ease-out, height 0.3s ease-out;
+}
+
+/* Vertical cursor line on the area chart — slides between points */
+.line-cursor {
+  animation: fade-in 0.3s ease-out both;
+  transition: x 0.3s ease-out;
+}
+
+/* ── Theme tabs ── */
+
+.theme-tab {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.2s, color 0.2s;
+}
+.theme-tab-active {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+}
+.theme-tab:hover {
+  transform: scale(1.18);
+  box-shadow:
+    0 0 14px color-mix(in srgb, var(--accent) 85%, transparent),
+    0 0 32px color-mix(in srgb, var(--accent) 55%, transparent);
+}
+
+/* ── Background graphics ── */
+
+.bg-orb {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+@keyframes drift {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50%      { transform: translate(40px, -30px) scale(1.08); }
+}
+.animate-drift      { animation: drift 24s ease-in-out infinite; }
+.animate-drift-slow { animation: drift 34s ease-in-out infinite reverse; }
+
+.bg-grid {
+  background-image: radial-gradient(
+    color-mix(in srgb, var(--text) 16%, transparent) 1px,
+    transparent 1px
+  );
+  background-size: 28px 28px;
+  -webkit-mask-image: radial-gradient(ellipse 75% 60% at 50% 38%, black 25%, transparent 72%);
+  mask-image: radial-gradient(ellipse 75% 60% at 50% 38%, black 25%, transparent 72%);
+}
+
+/* ── Accessibility ── */
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .animate-fade-up, .animate-fade-in, .animate-bounce-soft,
+  .animate-drift, .animate-drift-slow,
+  .bar-cursor-rise, .bar-cursor-sweep { animation: none; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+}

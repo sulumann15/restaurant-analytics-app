@@ -1,0 +1,209 @@
+date,customers,dishName,dishCount,dishRevenue
+2024-08-01,73,Chicken Tikka Masala,18,323.82
+2024-08-01,,Garlic Naan,18,71.82
+2024-08-01,,Samosas,21,146.79
+2024-08-01,,Vegetable Biryani,18,269.82
+2024-08-01,,Lamb Rogan Josh,16,319.84
+2024-08-01,,Dal Makhani,15,194.85
+2024-08-01,,Mango Lassi,16,79.84
+2024-08-01,,Gulab Jamun,14,83.86
+2024-08-02,79,Chicken Tikka Masala,25,449.75
+2024-08-02,,Garlic Naan,25,99.75
+2024-08-02,,Samosas,17,118.83
+2024-08-02,,Vegetable Biryani,17,254.83
+2024-08-02,,Lamb Rogan Josh,17,339.83
+2024-08-02,,Dal Makhani,15,194.85
+2024-08-02,,Mango Lassi,17,84.83
+2024-08-02,,Gulab Jamun,11,65.89
+2024-08-03,165,Chicken Tikka Masala,52,935.48
+2024-08-03,,Garlic Naan,40,159.60
+2024-08-03,,Samosas,38,265.62
+2024-08-03,,Vegetable Biryani,35,524.65
+2024-08-03,,Lamb Rogan Josh,41,819.59
+2024-08-03,,Dal Makhani,36,467.64
+2024-08-03,,Mango Lassi,29,144.71
+2024-08-03,,Gulab Jamun,28,167.72
+2024-08-04,174,Chicken Tikka Masala,53,953.47
+2024-08-04,,Garlic Naan,53,211.47
+2024-08-04,,Samosas,53,370.47
+2024-08-04,,Vegetable Biryani,40,599.60
+2024-08-04,,Lamb Rogan Josh,42,839.58
+2024-08-04,,Dal Makhani,36,467.64
+2024-08-04,,Mango Lassi,27,134.73
+2024-08-04,,Gulab Jamun,31,185.69
+2024-08-06,74,Chicken Tikka Masala,25,449.75
+2024-08-06,,Garlic Naan,19,75.81
+2024-08-06,,Samosas,22,153.78
+2024-08-06,,Vegetable Biryani,15,224.85
+2024-08-06,,Lamb Rogan Josh,18,359.82
+2024-08-06,,Dal Makhani,13,168.87
+2024-08-06,,Mango Lassi,16,79.84
+2024-08-06,,Gulab Jamun,10,59.90
+2024-08-07,64,Chicken Tikka Masala,16,287.84
+2024-08-07,,Garlic Naan,16,63.84
+2024-08-07,,Samosas,18,125.82
+2024-08-07,,Vegetable Biryani,12,179.88
+2024-08-07,,Lamb Rogan Josh,13,259.87
+2024-08-07,,Dal Makhani,12,155.88
+2024-08-07,,Mango Lassi,12,59.88
+2024-08-07,,Gulab Jamun,12,71.88
+2024-08-08,85,Chicken Tikka Masala,27,485.73
+2024-08-08,,Garlic Naan,21,83.79
+2024-08-08,,Samosas,21,146.79
+2024-08-08,,Vegetable Biryani,17,254.83
+2024-08-08,,Lamb Rogan Josh,18,359.82
+2024-08-08,,Dal Makhani,19,246.81
+2024-08-08,,Mango Lassi,19,94.81
+2024-08-08,,Gulab Jamun,13,77.87
+2024-08-09,77,Chicken Tikka Masala,22,395.78
+2024-08-09,,Garlic Naan,21,83.79
+2024-08-09,,Samosas,18,125.82
+2024-08-09,,Vegetable Biryani,15,224.85
+2024-08-09,,Lamb Rogan Josh,18,359.82
+2024-08-09,,Dal Makhani,15,194.85
+2024-08-09,,Mango Lassi,16,79.84
+2024-08-09,,Gulab Jamun,12,71.88
+2024-08-10,164,Chicken Tikka Masala,51,917.49
+2024-08-10,,Garlic Naan,41,163.59
+2024-08-10,,Samosas,36,251.64
+2024-08-10,,Vegetable Biryani,43,644.57
+2024-08-10,,Lamb Rogan Josh,35,699.65
+2024-08-10,,Dal Makhani,28,363.72
+2024-08-10,,Mango Lassi,26,129.74
+2024-08-10,,Gulab Jamun,24,143.76
+2024-08-11,169,Chicken Tikka Masala,43,773.57
+2024-08-11,,Garlic Naan,55,219.45
+2024-08-11,,Samosas,51,356.49
+2024-08-11,,Vegetable Biryani,36,539.64
+2024-08-11,,Lamb Rogan Josh,33,659.67
+2024-08-11,,Dal Makhani,35,454.65
+2024-08-11,,Mango Lassi,35,174.65
+2024-08-11,,Gulab Jamun,32,191.68
+2024-08-13,67,Chicken Tikka Masala,17,305.83
+2024-08-13,,Garlic Naan,19,75.81
+2024-08-13,,Samosas,18,125.82
+2024-08-13,,Vegetable Biryani,17,254.83
+2024-08-13,,Lamb Rogan Josh,14,279.86
+2024-08-13,,Dal Makhani,13,168.87
+2024-08-13,,Mango Lassi,13,64.87
+2024-08-13,,Gulab Jamun,11,65.89
+2024-08-14,76,Chicken Tikka Masala,25,449.75
+2024-08-14,,Garlic Naan,20,79.80
+2024-08-14,,Samosas,19,132.81
+2024-08-14,,Vegetable Biryani,15,224.85
+2024-08-14,,Lamb Rogan Josh,17,339.83
+2024-08-14,,Dal Makhani,16,207.84
+2024-08-14,,Mango Lassi,15,74.85
+2024-08-14,,Gulab Jamun,13,77.87
+2024-08-15,72,Chicken Tikka Masala,25,449.75
+2024-08-15,,Garlic Naan,19,75.81
+2024-08-15,,Samosas,21,146.79
+2024-08-15,,Vegetable Biryani,17,254.83
+2024-08-15,,Lamb Rogan Josh,16,319.84
+2024-08-15,,Dal Makhani,16,207.84
+2024-08-15,,Mango Lassi,14,69.86
+2024-08-15,,Gulab Jamun,12,71.88
+2024-08-16,69,Chicken Tikka Masala,19,341.81
+2024-08-16,,Garlic Naan,17,67.83
+2024-08-16,,Samosas,19,132.81
+2024-08-16,,Vegetable Biryani,18,269.82
+2024-08-16,,Lamb Rogan Josh,13,259.87
+2024-08-16,,Dal Makhani,12,155.88
+2024-08-16,,Mango Lassi,14,69.86
+2024-08-16,,Gulab Jamun,12,71.88
+2024-08-17,158,Chicken Tikka Masala,55,989.45
+2024-08-17,,Garlic Naan,49,195.51
+2024-08-17,,Samosas,40,279.60
+2024-08-17,,Vegetable Biryani,38,569.62
+2024-08-17,,Lamb Rogan Josh,36,719.64
+2024-08-17,,Dal Makhani,35,454.65
+2024-08-17,,Mango Lassi,32,159.68
+2024-08-17,,Gulab Jamun,26,155.74
+2024-08-18,157,Chicken Tikka Masala,41,737.59
+2024-08-18,,Garlic Naan,52,207.48
+2024-08-18,,Samosas,47,328.53
+2024-08-18,,Vegetable Biryani,39,584.61
+2024-08-18,,Lamb Rogan Josh,30,599.70
+2024-08-18,,Dal Makhani,26,337.74
+2024-08-18,,Mango Lassi,32,159.68
+2024-08-18,,Gulab Jamun,30,179.70
+2024-08-20,65,Chicken Tikka Masala,18,323.82
+2024-08-20,,Garlic Naan,20,79.80
+2024-08-20,,Samosas,17,118.83
+2024-08-20,,Vegetable Biryani,16,239.84
+2024-08-20,,Lamb Rogan Josh,13,259.87
+2024-08-20,,Dal Makhani,12,155.88
+2024-08-20,,Mango Lassi,13,64.87
+2024-08-20,,Gulab Jamun,12,71.88
+2024-08-21,70,Chicken Tikka Masala,25,449.75
+2024-08-21,,Garlic Naan,19,75.81
+2024-08-21,,Samosas,16,111.84
+2024-08-21,,Vegetable Biryani,16,239.84
+2024-08-21,,Lamb Rogan Josh,15,299.85
+2024-08-21,,Dal Makhani,13,168.87
+2024-08-21,,Mango Lassi,12,59.88
+2024-08-21,,Gulab Jamun,13,77.87
+2024-08-22,79,Chicken Tikka Masala,22,395.78
+2024-08-22,,Garlic Naan,24,95.76
+2024-08-22,,Samosas,24,167.76
+2024-08-22,,Vegetable Biryani,17,254.83
+2024-08-22,,Lamb Rogan Josh,15,299.85
+2024-08-22,,Dal Makhani,17,220.83
+2024-08-22,,Mango Lassi,15,74.85
+2024-08-22,,Gulab Jamun,14,83.86
+2024-08-23,79,Chicken Tikka Masala,27,485.73
+2024-08-23,,Garlic Naan,21,83.79
+2024-08-23,,Samosas,21,146.79
+2024-08-23,,Vegetable Biryani,18,269.82
+2024-08-23,,Lamb Rogan Josh,15,299.85
+2024-08-23,,Dal Makhani,15,194.85
+2024-08-23,,Mango Lassi,14,69.86
+2024-08-23,,Gulab Jamun,14,83.86
+2024-08-24,129,Chicken Tikka Masala,33,593.67
+2024-08-24,,Garlic Naan,40,159.60
+2024-08-24,,Samosas,35,244.65
+2024-08-24,,Vegetable Biryani,28,419.72
+2024-08-24,,Lamb Rogan Josh,24,479.76
+2024-08-24,,Dal Makhani,28,363.72
+2024-08-24,,Mango Lassi,21,104.79
+2024-08-24,,Gulab Jamun,19,113.81
+2024-08-25,163,Chicken Tikka Masala,49,881.51
+2024-08-25,,Garlic Naan,53,211.47
+2024-08-25,,Samosas,47,328.53
+2024-08-25,,Vegetable Biryani,40,599.60
+2024-08-25,,Lamb Rogan Josh,33,659.67
+2024-08-25,,Dal Makhani,34,441.66
+2024-08-25,,Mango Lassi,32,159.68
+2024-08-25,,Gulab Jamun,24,143.76
+2024-08-27,85,Chicken Tikka Masala,28,503.72
+2024-08-27,,Garlic Naan,21,83.79
+2024-08-27,,Samosas,21,146.79
+2024-08-27,,Vegetable Biryani,23,344.77
+2024-08-27,,Lamb Rogan Josh,16,319.84
+2024-08-27,,Dal Makhani,14,181.86
+2024-08-27,,Mango Lassi,18,89.82
+2024-08-27,,Gulab Jamun,11,65.89
+2024-08-28,56,Chicken Tikka Masala,16,287.84
+2024-08-28,,Garlic Naan,17,67.83
+2024-08-28,,Samosas,14,97.86
+2024-08-28,,Vegetable Biryani,13,194.87
+2024-08-28,,Lamb Rogan Josh,10,199.90
+2024-08-28,,Dal Makhani,10,129.90
+2024-08-28,,Mango Lassi,12,59.88
+2024-08-28,,Gulab Jamun,8,47.92
+2024-08-29,83,Chicken Tikka Masala,27,485.73
+2024-08-29,,Garlic Naan,26,103.74
+2024-08-29,,Samosas,21,146.79
+2024-08-29,,Vegetable Biryani,20,299.80
+2024-08-29,,Lamb Rogan Josh,20,399.80
+2024-08-29,,Dal Makhani,17,220.83
+2024-08-29,,Mango Lassi,14,69.86
+2024-08-29,,Gulab Jamun,13,77.87
+2024-08-30,58,Chicken Tikka Masala,19,341.81
+2024-08-30,,Garlic Naan,15,59.85
+2024-08-30,,Samosas,15,104.85
+2024-08-30,,Vegetable Biryani,15,224.85
+2024-08-30,,Lamb Rogan Josh,12,239.88
+2024-08-30,,Dal Makhani,11,142.89
+2024-08-30,,Mango Lassi,11,54.89
+2024-08-30,,Gulab Jamun,10,59.90

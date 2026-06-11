@@ -1,0 +1,209 @@
+date,customers,dishName,dishCount,dishRevenue
+2024-01-02,85,Margherita Pizza,30,389.70
+2024-01-02,,Pepperoni Pizza,28,419.72
+2024-01-02,,Garlic Bread,19,113.81
+2024-01-02,,Pasta Carbonara,25,399.75
+2024-01-02,,Caesar Salad,21,209.79
+2024-01-02,,Tiramisu,18,143.82
+2024-01-02,,Chicken Parmigiana,14,265.86
+2024-01-02,,Mushroom Risotto,15,254.85
+2024-01-03,63,Margherita Pizza,16,207.84
+2024-01-03,,Pepperoni Pizza,21,314.79
+2024-01-03,,Garlic Bread,18,107.82
+2024-01-03,,Pasta Carbonara,13,207.87
+2024-01-03,,Caesar Salad,12,119.88
+2024-01-03,,Tiramisu,12,95.88
+2024-01-03,,Chicken Parmigiana,10,189.90
+2024-01-03,,Mushroom Risotto,9,152.91
+2024-01-04,79,Margherita Pizza,24,311.76
+2024-01-04,,Pepperoni Pizza,24,359.76
+2024-01-04,,Garlic Bread,19,113.81
+2024-01-04,,Pasta Carbonara,16,255.84
+2024-01-04,,Caesar Salad,20,199.80
+2024-01-04,,Tiramisu,13,103.87
+2024-01-04,,Chicken Parmigiana,14,265.86
+2024-01-04,,Mushroom Risotto,10,169.90
+2024-01-05,69,Margherita Pizza,20,259.80
+2024-01-05,,Pepperoni Pizza,19,284.81
+2024-01-05,,Garlic Bread,20,119.80
+2024-01-05,,Pasta Carbonara,17,271.83
+2024-01-05,,Caesar Salad,17,169.83
+2024-01-05,,Tiramisu,12,95.88
+2024-01-05,,Chicken Parmigiana,14,265.86
+2024-01-05,,Mushroom Risotto,10,169.90
+2024-01-06,178,Margherita Pizza,50,649.50
+2024-01-06,,Pepperoni Pizza,52,779.48
+2024-01-06,,Garlic Bread,48,287.52
+2024-01-06,,Pasta Carbonara,50,799.50
+2024-01-06,,Caesar Salad,45,449.55
+2024-01-06,,Tiramisu,30,239.70
+2024-01-06,,Chicken Parmigiana,29,550.71
+2024-01-06,,Mushroom Risotto,25,424.75
+2024-01-07,127,Margherita Pizza,41,532.59
+2024-01-07,,Pepperoni Pizza,39,584.61
+2024-01-07,,Garlic Bread,29,173.71
+2024-01-07,,Pasta Carbonara,29,463.71
+2024-01-07,,Caesar Salad,31,309.69
+2024-01-07,,Tiramisu,28,223.72
+2024-01-07,,Chicken Parmigiana,22,417.78
+2024-01-07,,Mushroom Risotto,19,322.81
+2024-01-09,85,Margherita Pizza,24,311.76
+2024-01-09,,Pepperoni Pizza,25,374.75
+2024-01-09,,Garlic Bread,21,125.79
+2024-01-09,,Pasta Carbonara,18,287.82
+2024-01-09,,Caesar Salad,18,179.82
+2024-01-09,,Tiramisu,19,151.81
+2024-01-09,,Chicken Parmigiana,12,227.88
+2024-01-09,,Mushroom Risotto,12,203.88
+2024-01-10,74,Margherita Pizza,26,337.74
+2024-01-10,,Pepperoni Pizza,23,344.77
+2024-01-10,,Garlic Bread,21,125.79
+2024-01-10,,Pasta Carbonara,21,335.79
+2024-01-10,,Caesar Salad,15,149.85
+2024-01-10,,Tiramisu,14,111.86
+2024-01-10,,Chicken Parmigiana,13,246.87
+2024-01-10,,Mushroom Risotto,10,169.90
+2024-01-11,75,Margherita Pizza,20,259.80
+2024-01-11,,Pepperoni Pizza,19,284.81
+2024-01-11,,Garlic Bread,18,107.82
+2024-01-11,,Pasta Carbonara,16,255.84
+2024-01-11,,Caesar Salad,16,159.84
+2024-01-11,,Tiramisu,13,103.87
+2024-01-11,,Chicken Parmigiana,13,246.87
+2024-01-11,,Mushroom Risotto,11,186.89
+2024-01-12,71,Margherita Pizza,25,324.75
+2024-01-12,,Pepperoni Pizza,21,314.79
+2024-01-12,,Garlic Bread,19,113.81
+2024-01-12,,Pasta Carbonara,15,239.85
+2024-01-12,,Caesar Salad,18,179.82
+2024-01-12,,Tiramisu,16,127.84
+2024-01-12,,Chicken Parmigiana,14,265.86
+2024-01-12,,Mushroom Risotto,10,169.90
+2024-01-13,155,Margherita Pizza,41,532.59
+2024-01-13,,Pepperoni Pizza,41,614.59
+2024-01-13,,Garlic Bread,41,245.59
+2024-01-13,,Pasta Carbonara,43,687.57
+2024-01-13,,Caesar Salad,36,359.64
+2024-01-13,,Tiramisu,25,199.75
+2024-01-13,,Chicken Parmigiana,30,569.70
+2024-01-13,,Mushroom Risotto,23,390.77
+2024-01-14,152,Margherita Pizza,38,493.62
+2024-01-14,,Pepperoni Pizza,48,719.52
+2024-01-14,,Garlic Bread,33,197.67
+2024-01-14,,Pasta Carbonara,38,607.62
+2024-01-14,,Caesar Salad,36,359.64
+2024-01-14,,Tiramisu,27,215.73
+2024-01-14,,Chicken Parmigiana,30,569.70
+2024-01-14,,Mushroom Risotto,23,390.77
+2024-01-16,89,Margherita Pizza,29,376.71
+2024-01-16,,Pepperoni Pizza,21,314.79
+2024-01-16,,Garlic Bread,27,161.73
+2024-01-16,,Pasta Carbonara,19,303.81
+2024-01-16,,Caesar Salad,20,199.80
+2024-01-16,,Tiramisu,19,151.81
+2024-01-16,,Chicken Parmigiana,18,341.82
+2024-01-16,,Mushroom Risotto,14,237.86
+2024-01-17,76,Margherita Pizza,24,311.76
+2024-01-17,,Pepperoni Pizza,22,329.78
+2024-01-17,,Garlic Bread,17,101.83
+2024-01-17,,Pasta Carbonara,20,319.80
+2024-01-17,,Caesar Salad,18,179.82
+2024-01-17,,Tiramisu,16,127.84
+2024-01-17,,Chicken Parmigiana,14,265.86
+2024-01-17,,Mushroom Risotto,13,220.87
+2024-01-18,65,Margherita Pizza,20,259.80
+2024-01-18,,Pepperoni Pizza,22,329.78
+2024-01-18,,Garlic Bread,14,83.86
+2024-01-18,,Pasta Carbonara,17,271.83
+2024-01-18,,Caesar Salad,15,149.85
+2024-01-18,,Tiramisu,14,111.86
+2024-01-18,,Chicken Parmigiana,10,189.90
+2024-01-18,,Mushroom Risotto,8,135.92
+2024-01-19,86,Margherita Pizza,29,376.71
+2024-01-19,,Pepperoni Pizza,26,389.74
+2024-01-19,,Garlic Bread,21,125.79
+2024-01-19,,Pasta Carbonara,23,367.77
+2024-01-19,,Caesar Salad,19,189.81
+2024-01-19,,Tiramisu,18,143.82
+2024-01-19,,Chicken Parmigiana,13,246.87
+2024-01-19,,Mushroom Risotto,12,203.88
+2024-01-20,172,Margherita Pizza,54,701.46
+2024-01-20,,Pepperoni Pizza,54,809.46
+2024-01-20,,Garlic Bread,38,227.62
+2024-01-20,,Pasta Carbonara,45,719.55
+2024-01-20,,Caesar Salad,43,429.57
+2024-01-20,,Tiramisu,32,255.68
+2024-01-20,,Chicken Parmigiana,30,569.70
+2024-01-20,,Mushroom Risotto,25,424.75
+2024-01-21,185,Margherita Pizza,54,701.46
+2024-01-21,,Pepperoni Pizza,49,734.51
+2024-01-21,,Garlic Bread,54,323.46
+2024-01-21,,Pasta Carbonara,52,831.48
+2024-01-21,,Caesar Salad,44,439.56
+2024-01-21,,Tiramisu,39,311.61
+2024-01-21,,Chicken Parmigiana,29,550.71
+2024-01-21,,Mushroom Risotto,29,492.71
+2024-01-23,86,Margherita Pizza,25,324.75
+2024-01-23,,Pepperoni Pizza,24,359.76
+2024-01-23,,Garlic Bread,26,155.74
+2024-01-23,,Pasta Carbonara,21,335.79
+2024-01-23,,Caesar Salad,19,189.81
+2024-01-23,,Tiramisu,19,151.81
+2024-01-23,,Chicken Parmigiana,18,341.82
+2024-01-23,,Mushroom Risotto,11,186.89
+2024-01-24,92,Margherita Pizza,32,415.68
+2024-01-24,,Pepperoni Pizza,28,419.72
+2024-01-24,,Garlic Bread,25,149.75
+2024-01-24,,Pasta Carbonara,26,415.74
+2024-01-24,,Caesar Salad,19,189.81
+2024-01-24,,Tiramisu,19,151.81
+2024-01-24,,Chicken Parmigiana,14,265.86
+2024-01-24,,Mushroom Risotto,12,203.88
+2024-01-25,78,Margherita Pizza,21,272.79
+2024-01-25,,Pepperoni Pizza,23,344.77
+2024-01-25,,Garlic Bread,19,113.81
+2024-01-25,,Pasta Carbonara,20,319.80
+2024-01-25,,Caesar Salad,14,139.86
+2024-01-25,,Tiramisu,15,119.85
+2024-01-25,,Chicken Parmigiana,12,227.88
+2024-01-25,,Mushroom Risotto,12,203.88
+2024-01-26,82,Margherita Pizza,26,337.74
+2024-01-26,,Pepperoni Pizza,25,374.75
+2024-01-26,,Garlic Bread,18,107.82
+2024-01-26,,Pasta Carbonara,22,351.78
+2024-01-26,,Caesar Salad,20,199.80
+2024-01-26,,Tiramisu,18,143.82
+2024-01-26,,Chicken Parmigiana,13,246.87
+2024-01-26,,Mushroom Risotto,12,203.88
+2024-01-27,125,Margherita Pizza,31,402.69
+2024-01-27,,Pepperoni Pizza,33,494.67
+2024-01-27,,Garlic Bread,35,209.65
+2024-01-27,,Pasta Carbonara,29,463.71
+2024-01-27,,Caesar Salad,23,229.77
+2024-01-27,,Tiramisu,26,207.74
+2024-01-27,,Chicken Parmigiana,24,455.76
+2024-01-27,,Mushroom Risotto,21,356.79
+2024-01-28,184,Margherita Pizza,47,610.53
+2024-01-28,,Pepperoni Pizza,52,779.48
+2024-01-28,,Garlic Bread,40,239.60
+2024-01-28,,Pasta Carbonara,38,607.62
+2024-01-28,,Caesar Salad,43,429.57
+2024-01-28,,Tiramisu,32,255.68
+2024-01-28,,Chicken Parmigiana,33,626.67
+2024-01-28,,Mushroom Risotto,31,526.69
+2024-01-30,75,Margherita Pizza,26,337.74
+2024-01-30,,Pepperoni Pizza,22,329.78
+2024-01-30,,Garlic Bread,21,125.79
+2024-01-30,,Pasta Carbonara,16,255.84
+2024-01-30,,Caesar Salad,17,169.83
+2024-01-30,,Tiramisu,15,119.85
+2024-01-30,,Chicken Parmigiana,16,303.84
+2024-01-30,,Mushroom Risotto,12,203.88
+2024-01-31,81,Margherita Pizza,22,285.78
+2024-01-31,,Pepperoni Pizza,25,374.75
+2024-01-31,,Garlic Bread,19,113.81
+2024-01-31,,Pasta Carbonara,21,335.79
+2024-01-31,,Caesar Salad,16,159.84
+2024-01-31,,Tiramisu,18,143.82
+2024-01-31,,Chicken Parmigiana,16,303.84
+2024-01-31,,Mushroom Risotto,11,186.89

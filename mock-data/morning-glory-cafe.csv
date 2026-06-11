@@ -1,0 +1,201 @@
+date,customers,dishName,dishCount,dishRevenue
+2024-03-01,54,Pancake Stack,19,189.81
+2024-03-01,,Avocado Toast,16,207.84
+2024-03-01,,Eggs Benedict,12,167.88
+2024-03-01,,French Toast,14,153.86
+2024-03-01,,Breakfast Burrito,14,167.86
+2024-03-01,,Granola Bowl,12,107.88
+2024-03-01,,Croissant,12,59.88
+2024-03-01,,Fresh Orange Juice,10,39.90
+2024-03-02,117,Pancake Stack,34,339.66
+2024-03-02,,Avocado Toast,34,441.66
+2024-03-02,,Eggs Benedict,31,433.69
+2024-03-02,,French Toast,30,329.70
+2024-03-02,,Breakfast Burrito,25,299.75
+2024-03-02,,Granola Bowl,23,206.77
+2024-03-02,,Croissant,20,99.80
+2024-03-02,,Fresh Orange Juice,21,83.79
+2024-03-03,135,Pancake Stack,39,389.61
+2024-03-03,,Avocado Toast,42,545.58
+2024-03-03,,Eggs Benedict,34,475.66
+2024-03-03,,French Toast,34,373.66
+2024-03-03,,Breakfast Burrito,33,395.67
+2024-03-03,,Granola Bowl,23,206.77
+2024-03-03,,Croissant,28,139.72
+2024-03-03,,Fresh Orange Juice,24,95.76
+2024-03-04,55,Pancake Stack,15,149.85
+2024-03-04,,Avocado Toast,14,181.86
+2024-03-04,,Eggs Benedict,12,167.88
+2024-03-04,,French Toast,15,164.85
+2024-03-04,,Breakfast Burrito,11,131.89
+2024-03-04,,Granola Bowl,12,107.88
+2024-03-04,,Croissant,12,59.88
+2024-03-04,,Fresh Orange Juice,10,39.90
+2024-03-05,51,Pancake Stack,14,139.86
+2024-03-05,,Avocado Toast,13,168.87
+2024-03-05,,Eggs Benedict,15,209.85
+2024-03-05,,French Toast,12,131.88
+2024-03-05,,Breakfast Burrito,13,155.87
+2024-03-05,,Granola Bowl,10,89.90
+2024-03-05,,Croissant,9,44.91
+2024-03-05,,Fresh Orange Juice,7,27.93
+2024-03-06,77,Pancake Stack,25,249.75
+2024-03-06,,Avocado Toast,19,246.81
+2024-03-06,,Eggs Benedict,23,321.77
+2024-03-06,,French Toast,20,219.80
+2024-03-06,,Breakfast Burrito,21,251.79
+2024-03-06,,Granola Bowl,18,161.82
+2024-03-06,,Croissant,13,64.87
+2024-03-06,,Fresh Orange Juice,16,63.84
+2024-03-07,53,Pancake Stack,18,179.82
+2024-03-07,,Avocado Toast,15,194.85
+2024-03-07,,Eggs Benedict,15,209.85
+2024-03-07,,French Toast,15,164.85
+2024-03-07,,Breakfast Burrito,12,143.88
+2024-03-07,,Granola Bowl,9,80.91
+2024-03-07,,Croissant,9,44.91
+2024-03-07,,Fresh Orange Juice,8,31.92
+2024-03-08,72,Pancake Stack,22,219.78
+2024-03-08,,Avocado Toast,22,285.78
+2024-03-08,,Eggs Benedict,19,265.81
+2024-03-08,,French Toast,17,186.83
+2024-03-08,,Breakfast Burrito,14,167.86
+2024-03-08,,Granola Bowl,15,134.85
+2024-03-08,,Croissant,13,64.87
+2024-03-08,,Fresh Orange Juice,11,43.89
+2024-03-09,117,Pancake Stack,32,319.68
+2024-03-09,,Avocado Toast,30,389.70
+2024-03-09,,Eggs Benedict,25,349.75
+2024-03-09,,French Toast,33,362.67
+2024-03-09,,Breakfast Burrito,31,371.69
+2024-03-09,,Granola Bowl,20,179.80
+2024-03-09,,Croissant,25,124.75
+2024-03-09,,Fresh Orange Juice,21,83.79
+2024-03-10,152,Pancake Stack,41,409.59
+2024-03-10,,Avocado Toast,40,519.60
+2024-03-10,,Eggs Benedict,41,573.59
+2024-03-10,,French Toast,38,417.62
+2024-03-10,,Breakfast Burrito,41,491.59
+2024-03-10,,Granola Bowl,31,278.69
+2024-03-10,,Croissant,31,154.69
+2024-03-10,,Fresh Orange Juice,27,107.73
+2024-03-11,52,Pancake Stack,17,169.83
+2024-03-11,,Avocado Toast,17,220.83
+2024-03-11,,Eggs Benedict,14,195.86
+2024-03-11,,French Toast,13,142.87
+2024-03-11,,Breakfast Burrito,14,167.86
+2024-03-11,,Granola Bowl,11,98.89
+2024-03-11,,Croissant,11,54.89
+2024-03-11,,Fresh Orange Juice,10,39.90
+2024-03-12,50,Pancake Stack,18,179.82
+2024-03-12,,Avocado Toast,11,142.89
+2024-03-12,,Eggs Benedict,12,167.88
+2024-03-12,,French Toast,14,153.86
+2024-03-12,,Breakfast Burrito,14,167.86
+2024-03-12,,Granola Bowl,9,80.91
+2024-03-12,,Croissant,11,54.89
+2024-03-12,,Fresh Orange Juice,8,31.92
+2024-03-13,72,Pancake Stack,18,179.82
+2024-03-13,,Avocado Toast,19,246.81
+2024-03-13,,Eggs Benedict,18,251.82
+2024-03-13,,French Toast,19,208.81
+2024-03-13,,Breakfast Burrito,20,239.80
+2024-03-13,,Granola Bowl,13,116.87
+2024-03-13,,Croissant,14,69.86
+2024-03-13,,Fresh Orange Juice,12,47.88
+2024-03-14,72,Pancake Stack,18,179.82
+2024-03-14,,Avocado Toast,17,220.83
+2024-03-14,,Eggs Benedict,22,307.78
+2024-03-14,,French Toast,15,164.85
+2024-03-14,,Breakfast Burrito,17,203.83
+2024-03-14,,Granola Bowl,13,116.87
+2024-03-14,,Croissant,14,69.86
+2024-03-14,,Fresh Orange Juice,13,51.87
+2024-03-15,75,Pancake Stack,20,199.80
+2024-03-15,,Avocado Toast,22,285.78
+2024-03-15,,Eggs Benedict,22,307.78
+2024-03-15,,French Toast,17,186.83
+2024-03-15,,Breakfast Burrito,16,191.84
+2024-03-15,,Granola Bowl,17,152.83
+2024-03-15,,Croissant,15,74.85
+2024-03-15,,Fresh Orange Juice,16,63.84
+2024-03-16,153,Pancake Stack,47,469.53
+2024-03-16,,Avocado Toast,48,623.52
+2024-03-16,,Eggs Benedict,42,587.58
+2024-03-16,,French Toast,31,340.69
+2024-03-16,,Breakfast Burrito,41,491.59
+2024-03-16,,Granola Bowl,36,323.64
+2024-03-16,,Croissant,25,124.75
+2024-03-16,,Fresh Orange Juice,27,107.73
+2024-03-17,123,Pancake Stack,31,309.69
+2024-03-17,,Avocado Toast,36,467.64
+2024-03-17,,Eggs Benedict,35,489.65
+2024-03-17,,French Toast,33,362.67
+2024-03-17,,Breakfast Burrito,31,371.69
+2024-03-17,,Granola Bowl,29,260.71
+2024-03-17,,Croissant,21,104.79
+2024-03-17,,Fresh Orange Juice,20,79.80
+2024-03-18,61,Pancake Stack,19,189.81
+2024-03-18,,Avocado Toast,16,207.84
+2024-03-18,,Eggs Benedict,18,251.82
+2024-03-18,,French Toast,16,175.84
+2024-03-18,,Breakfast Burrito,16,191.84
+2024-03-18,,Granola Bowl,14,125.86
+2024-03-18,,Croissant,13,64.87
+2024-03-18,,Fresh Orange Juice,9,35.91
+2024-03-19,69,Pancake Stack,23,229.77
+2024-03-19,,Avocado Toast,18,233.82
+2024-03-19,,Eggs Benedict,19,265.81
+2024-03-19,,French Toast,18,197.82
+2024-03-19,,Breakfast Burrito,13,155.87
+2024-03-19,,Granola Bowl,12,107.88
+2024-03-19,,Croissant,14,69.86
+2024-03-19,,Fresh Orange Juice,11,43.89
+2024-03-20,55,Pancake Stack,18,179.82
+2024-03-20,,Avocado Toast,15,194.85
+2024-03-20,,Eggs Benedict,16,223.84
+2024-03-20,,French Toast,15,164.85
+2024-03-20,,Breakfast Burrito,12,143.88
+2024-03-20,,Granola Bowl,11,98.89
+2024-03-20,,Croissant,11,54.89
+2024-03-20,,Fresh Orange Juice,10,39.90
+2024-03-21,78,Pancake Stack,21,209.79
+2024-03-21,,Avocado Toast,20,259.80
+2024-03-21,,Eggs Benedict,21,293.79
+2024-03-21,,French Toast,21,230.79
+2024-03-21,,Breakfast Burrito,16,191.84
+2024-03-21,,Granola Bowl,16,143.84
+2024-03-21,,Croissant,15,74.85
+2024-03-21,,Fresh Orange Juice,14,55.86
+2024-03-22,77,Pancake Stack,27,269.73
+2024-03-22,,Avocado Toast,24,311.76
+2024-03-22,,Eggs Benedict,22,307.78
+2024-03-22,,French Toast,17,186.83
+2024-03-22,,Breakfast Burrito,20,239.80
+2024-03-22,,Granola Bowl,18,161.82
+2024-03-22,,Croissant,15,74.85
+2024-03-22,,Fresh Orange Juice,12,47.88
+2024-03-23,118,Pancake Stack,37,369.63
+2024-03-23,,Avocado Toast,36,467.64
+2024-03-23,,Eggs Benedict,32,447.68
+2024-03-23,,French Toast,26,285.74
+2024-03-23,,Breakfast Burrito,23,275.77
+2024-03-23,,Granola Bowl,20,179.80
+2024-03-23,,Croissant,25,124.75
+2024-03-23,,Fresh Orange Juice,18,71.82
+2024-03-24,105,Pancake Stack,32,319.68
+2024-03-24,,Avocado Toast,29,376.71
+2024-03-24,,Eggs Benedict,29,405.71
+2024-03-24,,French Toast,22,241.78
+2024-03-24,,Breakfast Burrito,24,287.76
+2024-03-24,,Granola Bowl,21,188.79
+2024-03-24,,Croissant,19,94.81
+2024-03-24,,Fresh Orange Juice,18,71.82
+2024-03-25,50,Pancake Stack,17,169.83
+2024-03-25,,Avocado Toast,15,194.85
+2024-03-25,,Eggs Benedict,11,153.89
+2024-03-25,,French Toast,14,153.86
+2024-03-25,,Breakfast Burrito,10,119.90
+2024-03-25,,Granola Bowl,11,98.89
+2024-03-25,,Croissant,10,49.90
+2024-03-25,,Fresh Orange Juice,7,27.93
